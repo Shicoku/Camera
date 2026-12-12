@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <array name="time_options">
+        <item>オフ</item>
+        <item>3秒</item>
+        <item>5秒</item>
+        <item>8秒</item>
+        <item>10秒</item>
+    </array>
+
+</resources>

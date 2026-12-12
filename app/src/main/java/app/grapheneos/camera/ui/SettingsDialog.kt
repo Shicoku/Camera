@@ -79,7 +79,8 @@ class SettingsDialog(val mActivity: MainActivity, themedContext: Context) :
 
     var waitForFocusLockSwitch: MaterialSwitch
 
-    private val timeOptions = mActivity.resources.getStringArray(R.array.time_options)
+    // Keep preference values independent of the localized time_options labels.
+    private val timeOptions = arrayOf("Off", "3s", "5s", "8s", "10s")
 
     private var includeAudioSetting: View
     private var enableEISSetting: View
@@ -278,7 +279,7 @@ class SettingsDialog(val mActivity: MainActivity, themedContext: Context) :
                     p3: Long
                 ) {
 
-                    val selectedOption = focusTimeoutSpinner.selectedItem.toString()
+                    val selectedOption = timeOptions[position]
                     updateFocusTimeout(selectedOption)
 
                 }
@@ -298,7 +299,7 @@ class SettingsDialog(val mActivity: MainActivity, themedContext: Context) :
                     p3: Long
                 ) {
 
-                    val selectedOption = timerSpinner.selectedItem.toString()
+                    val selectedOption = timeOptions[position]
 
                     if (selectedOption == timeOptions[0]) {
                         updateTimerDuration(0)

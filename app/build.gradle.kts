@@ -45,7 +45,7 @@ android {
     namespace = "app.grapheneos.camera"
 
     defaultConfig {
-        applicationId = "app.grapheneos.camera"
+        applicationId = "com.shicoku.camera"
         minSdk = 29
         targetSdk = 37
         versionCode = 95
@@ -87,7 +87,7 @@ android {
     }
 
     androidResources {
-        localeFilters += listOf("en")
+        localeFilters += listOf("en", "ja")
     }
 }
 
