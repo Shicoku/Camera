@@ -48,8 +48,8 @@ android {
         applicationId = "com.shicoku.camera"
         minSdk = 29
         targetSdk = 37
-        versionCode = 95
-        versionName = versionCode.toString()
+        versionCode = 1
+        versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -62,12 +62,10 @@ android {
             if (useKeystoreProperties) {
                 signingConfig = signingConfigs.getByName("release")
             }
-            resValue("string", "app_name", "Camera")
         }
 
         getByName("debug") {
             applicationIdSuffix = ".dev"
-            resValue("string", "app_name", "Camera d")
             // isDebuggable = false
         }
 
@@ -83,7 +81,6 @@ android {
     buildFeatures {
         viewBinding = true
         buildConfig = true
-        resValues = true
     }
 
     androidResources {
